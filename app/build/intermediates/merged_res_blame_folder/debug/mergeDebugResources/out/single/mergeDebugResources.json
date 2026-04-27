@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.phishingguard.app-debug-31:/drawable_circle_avatar.xml.flat",
+        "source": "com.phishingguard.app-main-33:/drawable/circle_avatar.xml"
+    },
+    {
+        "merged": "com.phishingguard.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.phishingguard.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.phishingguard.app-debug-31:/drawable_ic_launcher.xml.flat",
+        "source": "com.phishingguard.app-main-33:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.phishingguard.app-debug-31:/layout_activity_incoming_call.xml.flat",
+        "source": "com.phishingguard.app-main-33:/layout/activity_incoming_call.xml"
+    }
+]

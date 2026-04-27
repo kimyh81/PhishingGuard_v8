@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0A0E1A"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PhishingGuard"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:paddingTop="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="보이스피싱 감지 — 실제 전화 수신 자동 감지"
+        android:textSize="13sp"
+        android:textColor="#6B7280"
+        android:gravity="center"
+        android:paddingTop="4dp"
+        android:paddingBottom="20dp"/>
+
+    <TextView
+        android:id="@+id/tvPermissionStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="상태 확인 중..."
+        android:textSize="14sp"
+        android:textColor="#FFFFFF"
+        android:background="#1E293B"
+        android:padding="14dp"
+        android:gravity="center"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="필수 설정 (순서대로)"
+        android:textSize="13sp"
+        android:textColor="#60A5FA"
+        android:paddingBottom="10dp"/>
+
+    <Button
+        android:id="@+id/btnRequestPermission"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="① 전화 권한 허용"
+        android:textSize="14sp"
+        android:backgroundTint="#7C3AED"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnBattery"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="② 배터리 최적화 해제"
+        android:textSize="14sp"
+        android:backgroundTint="#DC2626"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="③ 다른 앱 위에 표시 허용 (핵심!)"
+        android:textSize="14sp"
+        android:backgroundTint="#D97706"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="③ 클릭 후 스위치를 ON으로 켜주세요 — 잠금화면에서 앱 표시에 필요합니다"
+        android:textSize="11sp"
+        android:textColor="#6B7280"
+        android:gravity="center"
+        android:layout_marginBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnAppSettings"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="④ 앱 상세 설정 (배터리: 제한 없음)"
+        android:textSize="14sp"
+        android:backgroundTint="#1D4ED8"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#1E293B"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnTestCall"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="수동 테스트 전화 실행"
+        android:textSize="14sp"
+        android:backgroundTint="#16A34A"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="실시간 로그"
+            android:textSize="13sp"
+            android:textColor="#60A5FA"/>
+
+        <Button
+            android:id="@+id/btnClearLog"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:text="초기화"
+            android:textSize="11sp"
+            android:backgroundTint="#374151"
+            android:textColor="#9CA3AF"
+            android:paddingHorizontal="12dp"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/scrollLog"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#111827"
+        android:padding="10dp">
+
+        <TextView
+            android:id="@+id/tvLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="11sp"
+            android:textColor="#4ADE80"
+            android:fontFamily="monospace"
+            android:lineSpacingExtra="2dp"/>
+    </ScrollView>
+
+</LinearLayout>

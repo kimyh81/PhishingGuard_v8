@@ -1,0 +1,26 @@
+R_DEF: Internal format may change without notice
+local
+drawable circle_avatar
+drawable ic_launcher
+id btnAnswer
+id btnAppSettings
+id btnBattery
+id btnClearLog
+id btnDecline
+id btnOverlay
+id btnRequestPermission
+id btnTestCall
+id buttonBlock
+id callerBlock
+id scrollLog
+id tvAnalyzing
+id tvDuration
+id tvLabel
+id tvLog
+id tvNumber
+id tvPermissionStatus
+id tvResponseTime
+layout activity_incoming_call
+layout activity_main
+string app_name
+style Theme.PhishingGuard

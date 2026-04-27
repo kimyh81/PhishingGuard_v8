@@ -1,0 +1,218 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.phishingguard"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+11-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:4:5-75
+11-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:4:22-72
+12    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+12-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:5:5-81
+12-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:5:22-78
+13    <uses-permission android:name="android.permission.VIBRATE" />
+13-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:6:5-66
+13-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:6:22-63
+14    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT" />
+14-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:7:5-81
+14-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:7:22-78
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+15-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:8:5-77
+15-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:8:22-74
+16    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+16-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:9:5-89
+16-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:9:22-86
+17    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+17-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:10:5-77
+17-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:10:22-74
+18    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+18-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:11:5-78
+18-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:11:22-75
+19
+20    <permission
+20-->[androidx.core:core:1.12.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\90755e248901a89ac2c1980bf562189b\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+21        android:name="com.phishingguard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+21-->[androidx.core:core:1.12.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\90755e248901a89ac2c1980bf562189b\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+22        android:protectionLevel="signature" />
+22-->[androidx.core:core:1.12.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\90755e248901a89ac2c1980bf562189b\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+23
+24    <uses-permission android:name="com.phishingguard.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+24-->[androidx.core:core:1.12.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\90755e248901a89ac2c1980bf562189b\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+24-->[androidx.core:core:1.12.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\90755e248901a89ac2c1980bf562189b\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+25
+26    <application
+26-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:13:5-67:19
+27        android:allowBackup="true"
+27-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:14:9-35
+28        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+28-->[androidx.core:core:1.12.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\90755e248901a89ac2c1980bf562189b\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+29        android:debuggable="true"
+30        android:extractNativeLibs="false"
+31        android:icon="@drawable/ic_launcher"
+31-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:15:9-45
+32        android:label="@string/app_name"
+32-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:17:9-41
+33        android:roundIcon="@drawable/ic_launcher"
+33-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:16:9-50
+34        android:supportsRtl="true"
+34-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:18:9-35
+35        android:testOnly="true"
+36        android:theme="@style/Theme.PhishingGuard" >
+36-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:19:9-51
+37        <activity
+37-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:21:9-29:20
+38            android:name="com.phishingguard.MainActivity"
+38-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:22:13-41
+39            android:exported="true"
+39-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:23:13-36
+40            android:screenOrientation="portrait" >
+40-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:24:13-49
+41            <intent-filter>
+41-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:25:13-28:29
+42                <action android:name="android.intent.action.MAIN" />
+42-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:26:17-69
+42-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:26:25-66
+43
+44                <category android:name="android.intent.category.LAUNCHER" />
+44-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:27:17-77
+44-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:27:27-74
+45            </intent-filter>
+46        </activity>
+47        <activity
+47-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:31:9-37:43
+48            android:name="com.phishingguard.IncomingCallActivity"
+48-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:32:13-49
+49            android:exported="false"
+49-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:33:13-37
+50            android:launchMode="singleInstance"
+50-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:34:13-48
+51            android:screenOrientation="portrait"
+51-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:35:13-49
+52            android:showOnLockScreen="true"
+52-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:36:13-44
+53            android:turnScreenOn="true" />
+53-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:37:13-40
+54
+55        <!-- 실제 전화 수신 감지 BroadcastReceiver -->
+56        <receiver
+56-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:40:9-47:20
+57            android:name="com.phishingguard.PhoneStateReceiver"
+57-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:41:13-47
+58            android:exported="true" >
+58-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:42:13-36
+59            <intent-filter android:priority="999" >
+59-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:43:13-46:29
+59-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:43:28-50
+60                <action android:name="android.intent.action.PHONE_STATE" />
+60-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:44:17-76
+60-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:44:25-73
+61                <action android:name="android.intent.action.NEW_OUTGOING_CALL" />
+61-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:45:17-82
+61-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:45:25-79
+62            </intent-filter>
+63        </receiver>
+64        <receiver
+64-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:49:9-56:20
+65            android:name="com.phishingguard.BootReceiver"
+65-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:50:13-41
+66            android:exported="true" >
+66-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:51:13-36
+67            <intent-filter>
+67-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:52:13-55:29
+68                <action android:name="android.intent.action.BOOT_COMPLETED" />
+68-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:53:17-79
+68-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:53:25-76
+69                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED" />
+69-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:54:17-86
+69-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:54:25-83
+70            </intent-filter>
+71        </receiver>
+72
+73        <service
+73-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:58:9-65:19
+74            android:name="com.phishingguard.CallMonitorService"
+74-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:59:13-47
+75            android:exported="false"
+75-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:60:13-37
+76            android:foregroundServiceType="specialUse" >
+76-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:61:13-55
+77            <property
+77-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:62:13-64:54
+78                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+78-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:63:17-76
+79                android:value="전화 수신 감지 및 보이스피싱 분석" />
+79-->C:\Users\yhol\OneDrive\Desktop\PhishingGuard_v8\app\src\main\AndroidManifest.xml:64:17-52
+80        </service>
+81
+82        <provider
+82-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\d6298a4d9e357739010b91512ffb76ce\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+83            android:name="androidx.startup.InitializationProvider"
+83-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\d6298a4d9e357739010b91512ffb76ce\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+84            android:authorities="com.phishingguard.androidx-startup"
+84-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\d6298a4d9e357739010b91512ffb76ce\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+85            android:exported="false" >
+85-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\d6298a4d9e357739010b91512ffb76ce\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+86            <meta-data
+86-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\d6298a4d9e357739010b91512ffb76ce\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+87                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+87-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\d6298a4d9e357739010b91512ffb76ce\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+88                android:value="androidx.startup" />
+88-->[androidx.emoji2:emoji2:1.2.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\d6298a4d9e357739010b91512ffb76ce\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+89            <meta-data
+89-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\yhol\.gradle\caches\9.0.0\transforms\f03c996aa1a3952921aae1317cf3ed55\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+90                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+90-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\yhol\.gradle\caches\9.0.0\transforms\f03c996aa1a3952921aae1317cf3ed55\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+91                android:value="androidx.startup" />
+91-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\yhol\.gradle\caches\9.0.0\transforms\f03c996aa1a3952921aae1317cf3ed55\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+92            <meta-data
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+93-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+94                android:value="androidx.startup" />
+94-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+95        </provider>
+96
+97        <receiver
+97-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+98            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+99            android:directBootAware="false"
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+100            android:enabled="true"
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+101            android:exported="true"
+101-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+102            android:permission="android.permission.DUMP" >
+102-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+103            <intent-filter>
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+104                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+105            </intent-filter>
+106            <intent-filter>
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+107                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+108            </intent-filter>
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+110                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+113                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\yhol\.gradle\caches\9.0.0\transforms\8ed39d70c281a9f5921c7b01e042abc9\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+114            </intent-filter>
+115        </receiver>
+116    </application>
+117
+118</manifest>

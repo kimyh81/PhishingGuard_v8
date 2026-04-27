@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050810">
+
+    <!-- 반응 시간 -->
+    <TextView
+        android:id="@+id/tvResponseTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚡ 반응 시간: --ms"
+        android:textSize="13sp"
+        android:textColor="#4ADE80"
+        android:fontFamily="monospace"
+        android:paddingTop="52dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- 발신자 정보 영역 -->
+    <LinearLayout
+        android:id="@+id/callerBlock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/buttonBlock"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- 상태 레이블 -->
+        <TextView
+            android:id="@+id/tvLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📞 실제 전화 수신"
+            android:textSize="15sp"
+            android:textColor="#60A5FA"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- 아이콘 -->
+        <TextView
+            android:layout_width="110dp"
+            android:layout_height="110dp"
+            android:text="📞"
+            android:textSize="52sp"
+            android:gravity="center"
+            android:background="@drawable/circle_avatar"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- 전화번호 -->
+        <TextView
+            android:id="@+id/tvNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="번호 없음"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#F8FAFC"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- 분석 상태 -->
+        <TextView
+            android:id="@+id/tvAnalyzing"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔍 보이스피싱 분석 준비 중..."
+            android:textSize="14sp"
+            android:textColor="#FBBF24"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- 통화 시간 -->
+        <TextView
+            android:id="@+id/tvDuration"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="00:00"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#4ADE80"
+            android:fontFamily="monospace"
+            android:visibility="gone"/>
+
+    </LinearLayout>
+
+    <!-- 버튼 영역 -->
+    <LinearLayout
+        android:id="@+id/buttonBlock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:paddingBottom="72dp"
+        android:paddingHorizontal="48dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- 거절 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnDecline"
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:text="✕"
+                android:textSize="26sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#DC2626"
+                app:cornerRadius="38dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="거절"
+                android:textSize="13sp"
+                android:textColor="#94A3B8"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- 수신 -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <Button
+                android:id="@+id/btnAnswer"
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:text="📞"
+                android:textSize="26sp"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#16A34A"
+                app:cornerRadius="38dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="수신"
+                android:textSize="13sp"
+                android:textColor="#94A3B8"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
